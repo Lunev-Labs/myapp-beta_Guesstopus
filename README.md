@@ -57,9 +57,11 @@ Updating
 
 Download the new APK and install it over the old one. If Android refuses the update, uninstall the old version first. Uninstalling deletes your stats, because they are stored only on the device.
 
+
+
 Report a bug
 
-Please [open an issue](https://github.com/[FILL IN: user]/[FILL IN: repo]/issues/new) and include:
+Please open an issue  issue (https://github.com/Lunev-Labs/myapp-beta_Guesstopus/issues) and include:
 
 Device model (for example, Samsung Galaxy Tab A9)
 Android version (Settings > About phone)
