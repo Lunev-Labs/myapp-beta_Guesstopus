@@ -19,15 +19,9 @@ Stats and streaks: wins, win percentage and guess distribution
 Over 2,000 secret words, no daily limit
 Light and dark themes that follow your device
 Works fully offline. No ads, no accounts, no permissions, and no data leaves your device
-Required hardware
 
-Version 1.2 has been tested on these devices:
 
-Device	Android version	Status
-[FILL IN: exact phone model]	[FILL IN]	[FILL IN: works / issues]
-[FILL IN: exact tablet model]	[FILL IN]	[FILL IN: works / issues]
-
-Other Android phones and tablets are expected to work, but they have not been tested. The app is portrait-only and uses the Android System WebView, so keep Android System WebView (or Chrome) up to date in the Play Store.
+Android phones and tablets are expected to work, but they have not been tested. The app is portrait-only and uses the Android System WebView, so keep Android System WebView (or Chrome) up to date in the Play Store.
 
 Minimum Android version
 
@@ -76,7 +70,8 @@ A screenshot, if you can
 
 Because the app collects no data, I can't see crashes or problems on your device, so your report is the only way I find out. Ideas and feature requests are welcome in the same place.
 
-If you can't use GitHub, email [FILL IN: contact email].
+If you can't use GitHub, email lunevlabs@gmail.com
+
 
 Beta disclaimer
 
