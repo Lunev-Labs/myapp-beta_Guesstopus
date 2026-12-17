@@ -30,7 +30,7 @@ Android 7.0 (Nougat, API 24) or newer.
 To check: Settings > About phone (or About tablet) > Android version.
 
 Download and install
-On your Android device, open the [Releases page](https://github.com/[FILL IN: user]/[FILL IN: repo]/releases) and download the latest .apk file.
+On your Android device, open the releases page (https://github.com/Lunev-Labs/myapp-beta_Guesstopus/releases) and download the latest .apk file.
 Open the downloaded file (from your browser's downloads or the Files app).
 If Android says it can't install apps from this source, turn on install unknown apps for the app you opened the file with (see below), then go back and open the file again.
 Tap Install, then Open.
